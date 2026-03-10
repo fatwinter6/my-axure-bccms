@@ -1,0 +1,97 @@
+﻿body {
+  margin:0px;
+  background-image:none;
+  position:static;
+  left:auto;
+  width:2323px;
+  margin-left:0;
+  margin-right:0;
+  text-align:left;
+}
+#base {
+  position:absolute;
+  z-index:0;
+}
+#u6181_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:2323px;
+  height:1103px;
+}
+#u6181 {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:2323px;
+  height:1103px;
+}
+#u6181_text {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:0px;
+  visibility:hidden;
+  word-wrap:break-word;
+}
+#u6182 {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:0px;
+  height:0px;
+}
+#u6183_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:483px;
+  height:214px;
+}
+#u6183 {
+  border-width:0px;
+  position:absolute;
+  left:376px;
+  top:403px;
+  width:483px;
+  height:214px;
+}
+#u6183_text {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:0px;
+  visibility:hidden;
+  word-wrap:break-word;
+}
+#u6184_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:478px;
+  height:72px;
+}
+#u6184 {
+  border-width:0px;
+  position:absolute;
+  left:379px;
+  top:597px;
+  width:478px;
+  height:72px;
+}
+#u6184_text {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:0px;
+  visibility:hidden;
+  word-wrap:break-word;
+}

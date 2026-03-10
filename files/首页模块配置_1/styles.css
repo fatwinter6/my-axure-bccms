@@ -1,0 +1,119 @@
+﻿body {
+  margin:0px;
+  background-image:none;
+  position:static;
+  left:auto;
+  width:2320px;
+  margin-left:0;
+  margin-right:0;
+  text-align:left;
+}
+#base {
+  position:absolute;
+  z-index:0;
+}
+#u23167_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:2320px;
+  height:1100px;
+}
+#u23167 {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:2320px;
+  height:1100px;
+}
+#u23167_text {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:0px;
+  visibility:hidden;
+  word-wrap:break-word;
+}
+#u23168 {
+  border-width:0px;
+  position:absolute;
+  left:1982px;
+  top:210px;
+  width:75px;
+  height:32px;
+  overflow:hidden;
+  background-image:url('../../resources/images/transparent.gif');
+}
+#u23169 {
+  border-width:0px;
+  position:absolute;
+  left:1982px;
+  top:293px;
+  width:75px;
+  height:32px;
+  overflow:hidden;
+  background-image:url('../../resources/images/transparent.gif');
+}
+#u23170 {
+  border-width:0px;
+  position:absolute;
+  left:1982px;
+  top:376px;
+  width:75px;
+  height:32px;
+  overflow:hidden;
+  background-image:url('../../resources/images/transparent.gif');
+}
+#u23171 {
+  border-width:0px;
+  position:absolute;
+  left:1982px;
+  top:459px;
+  width:75px;
+  height:32px;
+  overflow:hidden;
+  background-image:url('../../resources/images/transparent.gif');
+}
+#u23172 {
+  border-width:0px;
+  position:absolute;
+  left:1919px;
+  top:210px;
+  width:63px;
+  height:32px;
+  overflow:hidden;
+  background-image:url('../../resources/images/transparent.gif');
+}
+#u23173 {
+  border-width:0px;
+  position:absolute;
+  left:1919px;
+  top:293px;
+  width:63px;
+  height:32px;
+  overflow:hidden;
+  background-image:url('../../resources/images/transparent.gif');
+}
+#u23174 {
+  border-width:0px;
+  position:absolute;
+  left:1919px;
+  top:376px;
+  width:63px;
+  height:32px;
+  overflow:hidden;
+  background-image:url('../../resources/images/transparent.gif');
+}
+#u23175 {
+  border-width:0px;
+  position:absolute;
+  left:1919px;
+  top:459px;
+  width:63px;
+  height:32px;
+  overflow:hidden;
+  background-image:url('../../resources/images/transparent.gif');
+}

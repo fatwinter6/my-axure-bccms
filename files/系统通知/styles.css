@@ -1,0 +1,39 @@
+﻿body {
+  margin:0px;
+  background-image:none;
+  position:static;
+  left:auto;
+  width:2308px;
+  margin-left:0;
+  margin-right:0;
+  text-align:left;
+}
+#base {
+  position:absolute;
+  z-index:0;
+}
+#u6186_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:2308px;
+  height:990px;
+}
+#u6186 {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:2308px;
+  height:990px;
+}
+#u6186_text {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:0px;
+  visibility:hidden;
+  word-wrap:break-word;
+}

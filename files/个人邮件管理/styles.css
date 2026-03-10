@@ -1,0 +1,74 @@
+﻿body {
+  margin:0px;
+  background-image:none;
+  position:static;
+  left:auto;
+  width:2322px;
+  margin-left:0;
+  margin-right:0;
+  text-align:left;
+}
+#base {
+  position:absolute;
+  z-index:0;
+}
+#u23156_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:2322px;
+  height:1105px;
+}
+#u23156 {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:2322px;
+  height:1105px;
+}
+#u23156_text {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:0px;
+  visibility:hidden;
+  word-wrap:break-word;
+}
+#u23157_img {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:205px;
+  height:159px;
+}
+#u23157 {
+  border-width:0px;
+  position:absolute;
+  left:240px;
+  top:196px;
+  width:205px;
+  height:159px;
+}
+#u23157_text {
+  border-width:0px;
+  position:absolute;
+  left:0px;
+  top:0px;
+  width:0px;
+  visibility:hidden;
+  word-wrap:break-word;
+}
+#u23158 {
+  border-width:0px;
+  position:absolute;
+  left:234px;
+  top:96px;
+  width:211px;
+  height:47px;
+  overflow:hidden;
+  background-image:url('../../resources/images/transparent.gif');
+}
